@@ -1,0 +1,76 @@
+"""
+Data loaders for CIFAR-10.
+"""
+from pathlib import Path
+
+import matplotlib as mpl
+mpl.use('Agg')
+import matplotlib.pyplot as plt
+import numpy as np
+from torch.utils.data import DataLoader, Dataset
+from torchvision import transforms
+import torchvision.datasets as datasets
+
+
+
+class PartialDataset(Dataset):
+    def __init__(self, dataset, n_items=10):
+        self.dataset = dataset
+        self.n_items = n_items
+
+    def __getitem__(self, index):
+        return self.dataset[index]
+
+    def __len__(self):
+        return min(self.n_items, len(self.dataset))
+
+
+def get_cifar_loader(root=None, batch_size=128, train=True, shuffle=True, num_workers=4, n_items=-1):
+    if root is None:
+        root = Path(__file__).resolve().parent
+    root = str(Path(root).resolve())
+
+    normalize = transforms.Normalize(mean=[0.5, 0.5, 0.5],
+                                     std=[0.5, 0.5, 0.5])
+
+    data_transforms = transforms.Compose(
+        [transforms.ToTensor(),
+        normalize])
+
+    dataset = datasets.CIFAR10(root=root, train=train, download=True, transform=data_transforms)
+    if n_items > 0:
+        dataset = PartialDataset(dataset, n_items)
+
+    loader = DataLoader(dataset, batch_size=batch_size, shuffle=shuffle, num_workers=num_workers)
+
+    return loader
+
+
+def get_fake_cifar_loader(batch_size=128, train=True, shuffle=True, num_workers=0, n_items=128):
+    n_items = n_items if n_items > 0 else 128
+    normalize = transforms.Normalize(mean=[0.5, 0.5, 0.5],
+                                     std=[0.5, 0.5, 0.5])
+    data_transforms = transforms.Compose(
+        [transforms.ToTensor(),
+        normalize])
+    dataset = datasets.FakeData(
+        size=n_items,
+        image_size=(3, 32, 32),
+        num_classes=10,
+        transform=data_transforms,
+        random_offset=0 if train else 100000,
+    )
+    return DataLoader(dataset, batch_size=batch_size, shuffle=shuffle, num_workers=num_workers)
+
+if __name__ == '__main__':
+    train_loader = get_cifar_loader()
+    for X, y in train_loader:
+        print(X[0])
+        print(y[0])
+        print(X[0].shape)
+        img = np.transpose(X[0], [1,2,0])
+        plt.imshow(img*0.5 + 0.5)
+        plt.savefig('sample.png')
+        print(X[0].max())
+        print(X[0].min())
+        break

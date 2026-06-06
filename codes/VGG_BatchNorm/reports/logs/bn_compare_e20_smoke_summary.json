@@ -1,0 +1,26 @@
+[
+  {
+    "model": "vgg_a",
+    "lr": 0.001,
+    "parameters": 9750922,
+    "best_val_accuracy": 0.7763,
+    "last_train_loss": 0.07931548814833164,
+    "last_val_loss": 1.313098692035675,
+    "history_path": "E:\\University knowledge\\da3xia\\Deep learning\\HW3\\PJ2_2026\\codes\\VGG_BatchNorm\\reports\\logs\\bn_compare_e20_vgg_a_lr0.001_history.csv",
+    "figure_path": "E:\\University knowledge\\da3xia\\Deep learning\\HW3\\PJ2_2026\\codes\\VGG_BatchNorm\\reports\\figures\\bn_compare_e20_vgg_a_lr0.001_history.png",
+    "best_model_path": "E:\\University knowledge\\da3xia\\Deep learning\\HW3\\PJ2_2026\\codes\\VGG_BatchNorm\\reports\\models\\bn_compare_e20_vgg_a_lr0.001_best.pt",
+    "final_model_path": "E:\\University knowledge\\da3xia\\Deep learning\\HW3\\PJ2_2026\\codes\\VGG_BatchNorm\\reports\\models\\bn_compare_e20_vgg_a_lr0.001_final.pt"
+  },
+  {
+    "model": "vgg_a_bn",
+    "lr": 0.001,
+    "parameters": 9758474,
+    "best_val_accuracy": 0.8278,
+    "last_train_loss": 0.038706125182956456,
+    "last_val_loss": 0.8488565433502198,
+    "history_path": "E:\\University knowledge\\da3xia\\Deep learning\\HW3\\PJ2_2026\\codes\\VGG_BatchNorm\\reports\\logs\\bn_compare_e20_vgg_a_bn_lr0.001_history.csv",
+    "figure_path": "E:\\University knowledge\\da3xia\\Deep learning\\HW3\\PJ2_2026\\codes\\VGG_BatchNorm\\reports\\figures\\bn_compare_e20_vgg_a_bn_lr0.001_history.png",
+    "best_model_path": "E:\\University knowledge\\da3xia\\Deep learning\\HW3\\PJ2_2026\\codes\\VGG_BatchNorm\\reports\\models\\bn_compare_e20_vgg_a_bn_lr0.001_best.pt",
+    "final_model_path": "E:\\University knowledge\\da3xia\\Deep learning\\HW3\\PJ2_2026\\codes\\VGG_BatchNorm\\reports\\models\\bn_compare_e20_vgg_a_bn_lr0.001_final.pt"
+  }
+]

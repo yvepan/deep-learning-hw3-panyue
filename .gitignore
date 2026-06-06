@@ -1,0 +1,34 @@
+# Local Python environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# CIFAR-10 data and large archives
+codes/VGG_BatchNorm/data/cifar-10-python.tar.gz
+codes/VGG_BatchNorm/data/cifar-10-batches-py/
+
+# Trained model weights
+codes/VGG_BatchNorm/reports/models/*.pt
+
+# Raw per-batch logs can be regenerated and are large/noisy.
+codes/VGG_BatchNorm/reports/logs/*_batch_losses.json
+codes/VGG_BatchNorm/reports/logs/*_grad_norms.json
+
+# LaTeX build artifacts
+*.tex
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Generated/submission-only files
+*.pdf
+*.lyx
+upload_assets/
+
+# OS/editor artifacts
+.DS_Store
+Thumbs.db

@@ -1,0 +1,18 @@
+{
+  "VGG-A": {
+    "steps": 7820,
+    "mean_band_width": 0.3891248538804329,
+    "median_band_width": 0.38989849388599396,
+    "max_band_width": 2.784731388092041,
+    "first_500_mean_width": 0.3374880836009979,
+    "last_500_mean_width": 0.23395299933757632
+  },
+  "VGG-A-BN": {
+    "steps": 7820,
+    "mean_band_width": 0.11219241471097405,
+    "median_band_width": 0.09132112795487046,
+    "max_band_width": 0.4193144738674164,
+    "first_500_mean_width": 0.20477839636802672,
+    "last_500_mean_width": 0.05721425020182505
+  }
+}
