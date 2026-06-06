@@ -49,16 +49,6 @@ PJ2_2026/
 
 说明：CIFAR-10 是公开数据集，因此报告里使用官方数据集链接，不重复上传本地数据集压缩包。
 
-## 上传用文件
-
-为了方便提交，已将需要上传或已上传的文件整理到 `upload_assets`：
-
-- 代码包：`upload_assets/code_package/PJ2_2026_code_package.zip`
-- 最佳模型权重：`upload_assets/model_weights/main_task_e20_vgg_a_bn_adamw_wd0.0001_lr0.001_best.pt`
-- 上传说明：`upload_assets/UPLOAD_README.md`
-
-代码包不包含 `.venv`、CIFAR-10 数据集、模型权重、raw batch logs 或临时文件。代码、数据集和模型权重链接已在报告中列出。
-
 ## 重要文件
 
 - `final_report.md`：Markdown 版最终报告，用于导出 PDF。
