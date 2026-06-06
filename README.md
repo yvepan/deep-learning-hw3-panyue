@@ -32,9 +32,7 @@ BN 的 loss landscape 实验显示，跨学习率平均 loss-band width 从 `0.3
 PJ2_2026/
 ├─ final_report.md                  Markdown 版最终报告，用于导出 PDF
 ├─ README.md                        本说明文件
-├─ report_draft.md                  中文报告草稿
 ├─ reproduce_commands.md            复现实验命令
-├─ final_submission_checklist.md    提交前检查清单
 ├─ submission_manifest.md           关键文件大小和 SHA256
 ├─ codes/VGG_BatchNorm/             训练代码、日志、图表、原始模型权重和本地数据集
 ├─ submission_package/              GitHub 代码包
